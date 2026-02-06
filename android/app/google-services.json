@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "125908208740",
+    "project_id": "ptchrms",
+    "storage_bucket": "ptchrms.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:125908208740:android:83171ba246c2da4ab02371",
+        "android_client_info": {
+          "package_name": "com.tscan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjxJQEZkiegE38iXyV9zCSW5kuNla16FY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
